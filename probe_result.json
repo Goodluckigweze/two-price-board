@@ -1,0 +1,1193 @@
+{
+ "summary": {
+  "coins_checked": 90,
+  "coins_with_both_sides": 35,
+  "gaps_over_1_5pct": 0,
+  "gaps_over_3pct": 0,
+  "gaps_over_5pct": 0,
+  "top": [
+   {
+    "coin": "Injective",
+    "symbol": "INJ",
+    "id": "injective-protocol",
+    "cex_price": 5.29,
+    "dex_price": 5.27,
+    "gap_pct": 0.38,
+    "net_after_rough_costs_pct": -0.22,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 21086368,
+    "dex_vol": 54648,
+    "cex_venues": [
+     "binance",
+     "bingx",
+     "bitget",
+     "bitstamp",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Meteora",
+    "symbol": "MET",
+    "id": "meteora",
+    "cex_price": 0.161665,
+    "dex_price": 0.162154,
+    "gap_pct": -0.3,
+    "net_after_rough_costs_pct": -0.3,
+    "direction": "buy CEX sell DEX",
+    "cex_vol": 2541058,
+    "dex_vol": 1716026,
+    "cex_venues": [
+     "binance",
+     "bingx",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca"
+    ]
+   },
+   {
+    "coin": "Zebec Network",
+    "symbol": "ZBCN",
+    "id": "zebec-network",
+    "cex_price": 0.001376,
+    "dex_price": 0.00137938,
+    "gap_pct": -0.25,
+    "net_after_rough_costs_pct": -0.35,
+    "direction": "buy CEX sell DEX",
+    "cex_vol": 5877564,
+    "dex_vol": 247028,
+    "cex_venues": [
+     "bingx",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora"
+    ]
+   },
+   {
+    "coin": "Meta xStock",
+    "symbol": "METAX",
+    "id": "meta-xstock",
+    "cex_price": 652.65,
+    "dex_price": 650.99,
+    "gap_pct": 0.25,
+    "net_after_rough_costs_pct": -0.35,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 128189,
+    "dex_vol": 1477372,
+    "cex_venues": [
+     "bingx",
+     "gate",
+     "kraken",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Alphabet xStock",
+    "symbol": "GOOGLX",
+    "id": "alphabet-xstock",
+    "cex_price": 288.645,
+    "dex_price": 289.29,
+    "gap_pct": -0.22,
+    "net_after_rough_costs_pct": -0.38,
+    "direction": "buy CEX sell DEX",
+    "cex_vol": 242825,
+    "dex_vol": 1642285,
+    "cex_venues": [
+     "bingx",
+     "gate",
+     "kraken",
+     "lbank"
+    ],
+    "dex_venues": [
+     "orca",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Apple xStock",
+    "symbol": "AAPLX",
+    "id": "apple-xstock",
+    "cex_price": 347.485,
+    "dex_price": 348.185,
+    "gap_pct": -0.2,
+    "net_after_rough_costs_pct": -0.4,
+    "direction": "buy CEX sell DEX",
+    "cex_vol": 1306672,
+    "dex_vol": 197140,
+    "cex_venues": [
+     "bingx",
+     "gate",
+     "kraken",
+     "lbank"
+    ],
+    "dex_venues": [
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Virtuals Protocol",
+    "symbol": "VIRTUAL",
+    "id": "virtual-protocol",
+    "cex_price": 0.26570000000000005,
+    "dex_price": 0.26541,
+    "gap_pct": 0.11,
+    "net_after_rough_costs_pct": -0.49,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 3312413,
+    "dex_vol": 43007,
+    "cex_venues": [
+     "binance",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank",
+     "upbit"
+    ],
+    "dex_venues": [
+     "meteora"
+    ]
+   },
+   {
+    "coin": "NVIDIA xStock",
+    "symbol": "NVDAX",
+    "id": "nvidia-xstock",
+    "cex_price": 129.87,
+    "dex_price": 130.01,
+    "gap_pct": -0.11,
+    "net_after_rough_costs_pct": -0.49,
+    "direction": "buy CEX sell DEX",
+    "cex_vol": 1208688,
+    "dex_vol": 7519512,
+    "cex_venues": [
+     "bingx",
+     "gate",
+     "kraken",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Orca",
+    "symbol": "ORCA",
+    "id": "orca",
+    "cex_price": 1.052,
+    "dex_price": 1.0510000000000002,
+    "gap_pct": 0.1,
+    "net_after_rough_costs_pct": -0.5,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 4047381,
+    "dex_vol": 408235,
+    "cex_venues": [
+     "binance",
+     "bingx",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "orca"
+    ]
+   },
+   {
+    "coin": "Jupiter",
+    "symbol": "JUP",
+    "id": "jupiter-exchange-solana",
+    "cex_price": 0.201632,
+    "dex_price": 0.201452,
+    "gap_pct": 0.09,
+    "net_after_rough_costs_pct": -0.51,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 3423919,
+    "dex_vol": 3416194,
+    "cex_venues": [
+     "binance",
+     "bingx",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Render",
+    "symbol": "RENDER",
+    "id": "render-token",
+    "cex_price": 1.068,
+    "dex_price": 1.067,
+    "gap_pct": 0.09,
+    "net_after_rough_costs_pct": -0.51,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 5953549,
+    "dex_vol": 265163,
+    "cex_venues": [
+     "binance",
+     "bingx",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "dogwifhat",
+    "symbol": "WIF",
+    "id": "dogwifcoin",
+    "cex_price": 0.123958,
+    "dex_price": 0.123858,
+    "gap_pct": 0.08,
+    "net_after_rough_costs_pct": -0.52,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 11668669,
+    "dex_vol": 220918,
+    "cex_venues": [
+     "binance",
+     "bingx",
+     "bitget",
+     "bitstamp",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank",
+     "upbit"
+    ],
+    "dex_venues": [
+     "orca"
+    ]
+   },
+   {
+    "coin": "Grass",
+    "symbol": "GRASS",
+    "id": "grass",
+    "cex_price": 0.276907,
+    "dex_price": 0.277106,
+    "gap_pct": -0.07,
+    "net_after_rough_costs_pct": -0.53,
+    "direction": "buy CEX sell DEX",
+    "cex_vol": 5058621,
+    "dex_vol": 194317,
+    "cex_venues": [
+     "bingx",
+     "bitget",
+     "gate",
+     "kraken",
+     "kucoin",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca"
+    ]
+   },
+   {
+    "coin": "EURC",
+    "symbol": "EURC",
+    "id": "euro-coin",
+    "cex_price": 1.087,
+    "dex_price": 1.0865,
+    "gap_pct": 0.05,
+    "net_after_rough_costs_pct": -0.55,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 11399580,
+    "dex_vol": 4034055,
+    "cex_venues": [
+     "kraken"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca",
+     "raydium-clmm"
+    ]
+   },
+   {
+    "coin": "Tesla xStock",
+    "symbol": "TSLAX",
+    "id": "tesla-xstock",
+    "cex_price": 366.485,
+    "dex_price": 366.32,
+    "gap_pct": 0.05,
+    "net_after_rough_costs_pct": -0.55,
+    "direction": "buy DEX sell CEX",
+    "cex_vol": 1758303,
+    "dex_vol": 6731583,
+    "cex_venues": [
+     "bingx",
+     "gate",
+     "kraken",
+     "lbank"
+    ],
+    "dex_venues": [
+     "meteora",
+     "orca",
+     "raydium-clmm"
+    ]
+   }
+  ]
+ },
+ "all": [
+  {
+   "coin": "Injective",
+   "symbol": "INJ",
+   "id": "injective-protocol",
+   "cex_price": 5.29,
+   "dex_price": 5.27,
+   "gap_pct": 0.38,
+   "net_after_rough_costs_pct": -0.22,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 21086368,
+   "dex_vol": 54648,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "bitstamp",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Meteora",
+   "symbol": "MET",
+   "id": "meteora",
+   "cex_price": 0.161665,
+   "dex_price": 0.162154,
+   "gap_pct": -0.3,
+   "net_after_rough_costs_pct": -0.3,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 2541058,
+   "dex_vol": 1716026,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca"
+   ]
+  },
+  {
+   "coin": "Zebec Network",
+   "symbol": "ZBCN",
+   "id": "zebec-network",
+   "cex_price": 0.001376,
+   "dex_price": 0.00137938,
+   "gap_pct": -0.25,
+   "net_after_rough_costs_pct": -0.35,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 5877564,
+   "dex_vol": 247028,
+   "cex_venues": [
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora"
+   ]
+  },
+  {
+   "coin": "Meta xStock",
+   "symbol": "METAX",
+   "id": "meta-xstock",
+   "cex_price": 652.65,
+   "dex_price": 650.99,
+   "gap_pct": 0.25,
+   "net_after_rough_costs_pct": -0.35,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 128189,
+   "dex_vol": 1477372,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Alphabet xStock",
+   "symbol": "GOOGLX",
+   "id": "alphabet-xstock",
+   "cex_price": 288.645,
+   "dex_price": 289.29,
+   "gap_pct": -0.22,
+   "net_after_rough_costs_pct": -0.38,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 242825,
+   "dex_vol": 1642285,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Apple xStock",
+   "symbol": "AAPLX",
+   "id": "apple-xstock",
+   "cex_price": 347.485,
+   "dex_price": 348.185,
+   "gap_pct": -0.2,
+   "net_after_rough_costs_pct": -0.4,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 1306672,
+   "dex_vol": 197140,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Virtuals Protocol",
+   "symbol": "VIRTUAL",
+   "id": "virtual-protocol",
+   "cex_price": 0.26570000000000005,
+   "dex_price": 0.26541,
+   "gap_pct": 0.11,
+   "net_after_rough_costs_pct": -0.49,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 3312413,
+   "dex_vol": 43007,
+   "cex_venues": [
+    "binance",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank",
+    "upbit"
+   ],
+   "dex_venues": [
+    "meteora"
+   ]
+  },
+  {
+   "coin": "NVIDIA xStock",
+   "symbol": "NVDAX",
+   "id": "nvidia-xstock",
+   "cex_price": 129.87,
+   "dex_price": 130.01,
+   "gap_pct": -0.11,
+   "net_after_rough_costs_pct": -0.49,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 1208688,
+   "dex_vol": 7519512,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Orca",
+   "symbol": "ORCA",
+   "id": "orca",
+   "cex_price": 1.052,
+   "dex_price": 1.0510000000000002,
+   "gap_pct": 0.1,
+   "net_after_rough_costs_pct": -0.5,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 4047381,
+   "dex_vol": 408235,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca"
+   ]
+  },
+  {
+   "coin": "Jupiter",
+   "symbol": "JUP",
+   "id": "jupiter-exchange-solana",
+   "cex_price": 0.201632,
+   "dex_price": 0.201452,
+   "gap_pct": 0.09,
+   "net_after_rough_costs_pct": -0.51,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 3423919,
+   "dex_vol": 3416194,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Render",
+   "symbol": "RENDER",
+   "id": "render-token",
+   "cex_price": 1.068,
+   "dex_price": 1.067,
+   "gap_pct": 0.09,
+   "net_after_rough_costs_pct": -0.51,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 5953549,
+   "dex_vol": 265163,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "dogwifhat",
+   "symbol": "WIF",
+   "id": "dogwifcoin",
+   "cex_price": 0.123958,
+   "dex_price": 0.123858,
+   "gap_pct": 0.08,
+   "net_after_rough_costs_pct": -0.52,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 11668669,
+   "dex_vol": 220918,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "bitstamp",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank",
+    "upbit"
+   ],
+   "dex_venues": [
+    "orca"
+   ]
+  },
+  {
+   "coin": "Grass",
+   "symbol": "GRASS",
+   "id": "grass",
+   "cex_price": 0.276907,
+   "dex_price": 0.277106,
+   "gap_pct": -0.07,
+   "net_after_rough_costs_pct": -0.53,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 5058621,
+   "dex_vol": 194317,
+   "cex_venues": [
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca"
+   ]
+  },
+  {
+   "coin": "EURC",
+   "symbol": "EURC",
+   "id": "euro-coin",
+   "cex_price": 1.087,
+   "dex_price": 1.0865,
+   "gap_pct": 0.05,
+   "net_after_rough_costs_pct": -0.55,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 11399580,
+   "dex_vol": 4034055,
+   "cex_venues": [
+    "kraken"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Tesla xStock",
+   "symbol": "TSLAX",
+   "id": "tesla-xstock",
+   "cex_price": 366.485,
+   "dex_price": 366.32,
+   "gap_pct": 0.05,
+   "net_after_rough_costs_pct": -0.55,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 1758303,
+   "dex_vol": 6731583,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Jito",
+   "symbol": "JTO",
+   "id": "jito-governance-token",
+   "cex_price": 0.157147,
+   "dex_price": 0.157072,
+   "gap_pct": 0.05,
+   "net_after_rough_costs_pct": -0.55,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 3443163,
+   "dex_vol": 64075,
+   "cex_venues": [
+    "binance",
+    "bitget",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca"
+   ]
+  },
+  {
+   "coin": "SP500 xStock",
+   "symbol": "SPYX",
+   "id": "sp500-xstock",
+   "cex_price": 720.65,
+   "dex_price": 720.26,
+   "gap_pct": 0.05,
+   "net_after_rough_costs_pct": -0.55,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 404941,
+   "dex_vol": 3802117,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Coinbase xStock",
+   "symbol": "COINX",
+   "id": "coinbase-xstock",
+   "cex_price": 97.78,
+   "dex_price": 97.82,
+   "gap_pct": -0.04,
+   "net_after_rough_costs_pct": -0.56,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 734337,
+   "dex_vol": 392704,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "PAX Gold",
+   "symbol": "PAXG",
+   "id": "pax-gold",
+   "cex_price": 3736.39,
+   "dex_price": 3737.38,
+   "gap_pct": -0.03,
+   "net_after_rough_costs_pct": -0.57,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 42007192,
+   "dex_vol": 285527,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca"
+   ]
+  },
+  {
+   "coin": "Official Trump",
+   "symbol": "TRUMP",
+   "id": "official-trump",
+   "cex_price": 0.76075,
+   "dex_price": 0.760972,
+   "gap_pct": -0.03,
+   "net_after_rough_costs_pct": -0.57,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 15838598,
+   "dex_vol": 2414380,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "bitstamp",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "World Liberty Financial",
+   "symbol": "WLFI",
+   "id": "world-liberty-financial",
+   "cex_price": 0.007355,
+   "dex_price": 0.00735752,
+   "gap_pct": -0.03,
+   "net_after_rough_costs_pct": -0.57,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 13480639,
+   "dex_vol": 20379,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora"
+   ]
+  },
+  {
+   "coin": "Circle xStock",
+   "symbol": "CRCLX",
+   "id": "circle-xstock",
+   "cex_price": 45.925,
+   "dex_price": 45.94,
+   "gap_pct": -0.03,
+   "net_after_rough_costs_pct": -0.57,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 1865386,
+   "dex_vol": 4645274,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Starknet",
+   "symbol": "STRK",
+   "id": "starknet",
+   "cex_price": 0.053707000000000005,
+   "dex_price": 0.0537155,
+   "gap_pct": -0.02,
+   "net_after_rough_costs_pct": -0.58,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 177281457,
+   "dex_vol": 5977954,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank",
+    "upbit"
+   ],
+   "dex_venues": [
+    "meteora",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Pyth Network",
+   "symbol": "PYTH",
+   "id": "pyth-network",
+   "cex_price": 0.04097617,
+   "dex_price": 0.04098616,
+   "gap_pct": -0.02,
+   "net_after_rough_costs_pct": -0.58,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 1709712,
+   "dex_vol": 329631,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Wormhole",
+   "symbol": "W",
+   "id": "wormhole",
+   "cex_price": 0.00744749,
+   "dex_price": 0.00744592,
+   "gap_pct": 0.02,
+   "net_after_rough_costs_pct": -0.58,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 2549965,
+   "dex_vol": 59347,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "pumpswap"
+   ]
+  },
+  {
+   "coin": "Fartcoin",
+   "symbol": "FARTCOIN",
+   "id": "fartcoin",
+   "cex_price": 0.061841,
+   "dex_price": 0.061831,
+   "gap_pct": 0.02,
+   "net_after_rough_costs_pct": -0.58,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 2475518,
+   "dex_vol": 126323,
+   "cex_venues": [
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca"
+   ]
+  },
+  {
+   "coin": "FIGHT",
+   "symbol": "FIGHT",
+   "id": "fight-2",
+   "cex_price": 0.023422835,
+   "dex_price": 0.02342453,
+   "gap_pct": -0.01,
+   "net_after_rough_costs_pct": -0.59,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 2585028,
+   "dex_vol": 291414,
+   "cex_venues": [
+    "kraken",
+    "kucoin"
+   ],
+   "dex_venues": [
+    "meteora"
+   ]
+  },
+  {
+   "coin": "Useless Coin",
+   "symbol": "USELESS",
+   "id": "useless-3",
+   "cex_price": 0.079268,
+   "dex_price": 0.079263,
+   "gap_pct": 0.01,
+   "net_after_rough_costs_pct": -0.59,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 4889827,
+   "dex_vol": 327942,
+   "cex_venues": [
+    "bingx",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca"
+   ]
+  },
+  {
+   "coin": "Global Dollar",
+   "symbol": "USDG",
+   "id": "global-dollar",
+   "cex_price": 1.0,
+   "dex_price": 0.999981,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy DEX sell CEX",
+   "cex_vol": 26493273,
+   "dex_vol": 6876572,
+   "cex_venues": [
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Pump.fun",
+   "symbol": "PUMP",
+   "id": "pump-fun",
+   "cex_price": 0.00233321,
+   "dex_price": 0.00233321,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 15616740,
+   "dex_vol": 6984567,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "pumpswap",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Pudgy Penguins",
+   "symbol": "PENGU",
+   "id": "pudgy-penguins",
+   "cex_price": 0.00343584,
+   "dex_price": 0.00343584,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 4810079,
+   "dex_vol": 121222,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "bitstamp",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "pumpswap"
+   ]
+  },
+  {
+   "coin": "Raydium",
+   "symbol": "RAY",
+   "id": "raydium",
+   "cex_price": 1.18,
+   "dex_price": 1.18,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 4546311,
+   "dex_vol": 2205981,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "Bonk",
+   "symbol": "BONK",
+   "id": "bonk",
+   "cex_price": 1.93e-06,
+   "dex_price": 1.93e-06,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 4250015,
+   "dex_vol": 687235,
+   "cex_venues": [
+    "binance",
+    "bingx",
+    "bitget",
+    "bitstamp",
+    "gate",
+    "kraken",
+    "kucoin",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca"
+   ]
+  },
+  {
+   "coin": "Jito Staked SOL",
+   "symbol": "JITOSOL",
+   "id": "jito-staked-sol",
+   "cex_price": 78.43,
+   "dex_price": 78.43,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 378635,
+   "dex_vol": 2153090,
+   "cex_venues": [
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  },
+  {
+   "coin": "SpaceX xStock",
+   "symbol": "SPCXX",
+   "id": "spacex-xstocks",
+   "cex_price": 129.07,
+   "dex_price": 129.07,
+   "gap_pct": 0.0,
+   "net_after_rough_costs_pct": -0.6,
+   "direction": "buy CEX sell DEX",
+   "cex_vol": 781089,
+   "dex_vol": 2115208,
+   "cex_venues": [
+    "gate",
+    "kraken",
+    "lbank"
+   ],
+   "dex_venues": [
+    "meteora",
+    "orca",
+    "raydium-clmm"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Price Board</title>
+<style>
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #f6f6f3; color: #1d1f23;
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.55;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 40px 24px 64px; }
+h1, h2, h3 {
+  font-family: "Space Grotesk", "Inter", -apple-system, sans-serif;
+  color: #14161a; margin: 0;
+}
+h1 { font-size: 40px; font-weight: 700; letter-spacing: 0.01em; }
+h2 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+h3 { font-size: 19px; font-weight: 600; }
+.site-head { border-bottom: 2px solid #14161a; padding-bottom: 24px; }
+.tagline { font-size: 18px; color: #3c4046; max-width: 46em; margin: 12px 0 0; }
+.meta { margin-top: 16px; color: #5b5f66; font-size: 14px; }
+.meta strong { color: #1d1f23; font-weight: 600; }
+.attribution { font-weight: 600; color: #1d1f23; }
+.stats {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+  margin: 28px 0 8px;
+}
+.stat {
+  background: #ffffff; border: 1px solid #e2e2da; border-radius: 10px;
+  padding: 14px 16px;
+}
+.stat .num { font-family: "Space Grotesk", sans-serif; font-size: 26px; font-weight: 700; }
+.stat .lbl { font-size: 13px; color: #5b5f66; margin-top: 2px; }
+section { margin-top: 44px; }
+.section-note { color: #5b5f66; margin: 0 0 18px; max-width: 48em; }
+.card {
+  background: #ffffff; border: 1px solid #e2e2da; border-radius: 12px;
+  padding: 22px 24px; margin-bottom: 16px;
+}
+.card.live { border-left: 6px solid #177245; }
+.card.watch { border-left: 6px solid #c9c9c0; padding: 16px 20px; }
+.card.kill { border-left: 6px solid #b3382e; }
+.card-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+.symbol { color: #5b5f66; font-weight: 600; }
+.direction { color: #3c4046; font-size: 14px; }
+.verdict-chip {
+  margin-left: auto; font-size: 13px; font-weight: 600; padding: 3px 10px;
+  border-radius: 999px; background: #e8f3ec; color: #177245;
+  border: 1px solid #bcd8c6;
+}
+.verdict-chip.watch { background: #f2f2ec; color: #5b5f66; border-color: #dcdcd2; }
+.verdict-chip.kill { background: #f9ecea; color: #b3382e; border-color: #ecc7c2; }
+.verdict-chip.unverified { background: #fdf6e0; color: #8a6400; border-color: #eadfae; }
+.prices {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0;
+}
+.price-box { background: #f6f6f3; border: 1px solid #e8e8e0; border-radius: 8px; padding: 12px 14px; }
+.price-box .side { font-size: 13px; font-weight: 600; color: #5b5f66; text-transform: uppercase; letter-spacing: 0.05em; }
+.price-box .price { font-family: "Space Grotesk", sans-serif; font-size: 24px; font-weight: 700; margin: 2px 0; }
+.price-box .venues { font-size: 13px; color: #5b5f66; }
+table.stack { width: 100%; border-collapse: collapse; margin: 8px 0 4px; }
+table.stack td { padding: 6px 0; border-bottom: 1px solid #eeeedf; vertical-align: top; }
+table.stack td.val { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 16px; }
+table.stack tr.total td { font-weight: 600; border-bottom: 2px solid #14161a; }
+table.stack tr.net td { font-weight: 700; font-size: 18px; border-bottom: none; }
+.positive { color: #177245; }
+.negative { color: #b3382e; }
+.method-note { font-size: 13px; color: #5b5f66; margin: 4px 0 0; }
+.checks { margin: 14px 0 0; padding: 0; list-style: none; }
+.checks li { padding: 5px 0; border-bottom: 1px solid #f0f0e8; font-size: 14px; }
+.checks li:last-child { border-bottom: none; }
+.check-status { font-weight: 600; }
+.check-status.pass { color: #177245; }
+.check-status.caution { color: #8a6400; }
+.check-status.kill { color: #b3382e; }
+.check-status.unknown { color: #5b5f66; }
+.check-reason { color: #3c4046; }
+.gap-facts { display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 14px; font-size: 15px; }
+.gap-facts .fact b { font-weight: 600; }
+.empty-state {
+  background: #ffffff; border: 1px solid #e2e2da; border-left: 6px solid #177245;
+  border-radius: 12px; padding: 24px;
+}
+.empty-state p { margin: 0 0 10px; max-width: 46em; }
+.empty-state p:last-child { margin-bottom: 0; }
+.watch-line { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 8px; font-size: 15px; }
+.watch-reason { color: #5b5f66; font-size: 14px; margin-top: 6px; }
+.kill-reasons { margin: 8px 0 0; padding-left: 20px; color: #3c4046; }
+.kill-reasons li { margin: 2px 0; }
+footer {
+  margin-top: 56px; border-top: 1px solid #dcdcd2; padding-top: 18px;
+  color: #5b5f66; font-size: 14px;
+}
+@media (max-width: 860px) {
+  .stats { grid-template-columns: repeat(3, 1fr); }
+  .prices { grid-template-columns: 1fr; }
+  h1 { font-size: 32px; }
+}
+@media (max-width: 520px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .wrap { padding: 28px 16px 48px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-head">
+    <h1>Two Price Board</h1>
+    <p class="tagline">The same token trades on big exchanges and inside
+    Solana pools at the same time, and the two prices drift apart. This
+    board shows only the gaps that survive real trading costs and trap
+    checks, and it shows its working for every number.</p>
+    <p class="meta">Latest cycle <strong>3</strong> at <strong>19:34:47 UTC</strong>. <strong>56</strong> tokens watched. <span class='attribution'>Data by Coingecko API</span></p>
+  </header>
+  <div class='stats'><div class='stat'><div class='num'>3</div><div class='lbl'>Cycles run today</div></div><div class='stat'><div class='num'>22</div><div class='lbl'>Gaps assessed today</div></div><div class='stat'><div class='num'>0</div><div class='lbl'>Live gaps right now</div></div><div class='stat'><div class='num'>2</div><div class='lbl'>Gaps killed today</div></div><div class='stat'><div class='num'>+0.90%</div><div class='lbl'>Best raw gap today</div></div><div class='stat'><div class='num'>-0.25%</div><div class='lbl'>Best net gap today</div></div></div>
+  
+<section>
+  <h2>Live gaps</h2>
+  <p class="section-note">Gaps that survived the full cost stack and every
+  trap check, at a size the pool can actually take.</p>
+  
+<div class="empty-state">
+  <h3>No live gaps right now, and that is the honest answer</h3>
+  <p>Every gap the board saw in the latest cycle was either eaten by real
+  trading costs or killed as a trap. A gap only earns a place in this
+  section when money could actually survive the trip between the two
+  prices, at a stated size, with every cost on the table.</p>
+  <p>Most boards would fill this space with fantasy numbers. This one
+  would rather show you an empty section and the evidence below.</p>
+</div>
+</section>
+<section>
+  <h2>Near misses</h2>
+  <p class="section-note">Real gaps between the two prices that the costs
+  ate. They are shown so the size of the cost stack is never a secret.</p>
+  
+<article class="card watch">
+  <div class="card-top">
+    <h3>Starknet</h3>
+    <span class="symbol">STRK</span>
+    <span class="direction">Cheaper on the exchanges</span>
+    <span class="verdict-chip watch">Near miss</span>
+  </div>
+  <div class="watch-line">
+    <span>Exchanges <b>$0.05276</b></span>
+    <span>Solana pools <b>$0.05307</b></span>
+    <span>Raw gap <b>+0.59%</b></span>
+    <span>Best net after costs <b class="negative">-1.00%</b>
+      at $500</span>
+  </div>
+  <p class="watch-reason">best net gap -1.00% is under the 0.5% live bar after costs</p>
+</article>
+<article class="card watch">
+  <div class="card-top">
+    <h3>Arcium</h3>
+    <span class="symbol">ARX</span>
+    <span class="direction">Cheaper in the Solana pool</span>
+    <span class="verdict-chip watch">Near miss</span>
+  </div>
+  <div class="watch-line">
+    <span>Exchanges <b>$0.1815</b></span>
+    <span>Solana pools <b>$0.18077</b></span>
+    <span>Raw gap <b>+0.41%</b></span>
+    <span>Best net after costs <b class="negative">-1.25%</b>
+      at $500</span>
+  </div>
+  <p class="watch-reason">best net gap -1.25% is under the 0.5% live bar after costs</p>
+</article>
+<article class="card watch">
+  <div class="card-top">
+    <h3>Claudia</h3>
+    <span class="symbol">CLAUDIA</span>
+    <span class="direction">Cheaper on the exchanges</span>
+    <span class="verdict-chip watch">Near miss</span>
+  </div>
+  <div class="watch-line">
+    <span>Exchanges <b>$0.01241</b></span>
+    <span>Solana pools <b>$0.01245</b></span>
+    <span>Raw gap <b>+0.30%</b></span>
+    <span>Best net after costs <b class="negative">-1.20%</b>
+      at $1,000</span>
+  </div>
+  <p class="watch-reason">best net gap -1.20% is under the 0.5% live bar after costs</p>
+</article><h3 style='margin: 22px 0 10px;'>Unverified this cycle</h3><p class='section-note'>These gaps could not be stood behind, usually because the two price stamps were too far apart in time to trust the comparison.</p>
+<article class="card watch">
+  <div class="card-top">
+    <h3>Ondo US Dollar Yield</h3>
+    <span class="symbol">USDY</span>
+    <span class="direction">Cheaper in the Solana pool</span>
+    <span class="verdict-chip unverified">Unverified</span>
+  </div>
+  <div class="watch-line">
+    <span>Exchanges <b>$1.16</b></span>
+    <span>Solana pools <b>$1.15</b></span>
+    <span>Raw gap <b>+0.87%</b></span>
+    <span>Best net after costs <b class="negative">-0.25%</b>
+      at $1,000</span>
+  </div>
+  <p class="watch-reason">the two sides&#x27; ticker timestamps are 357s apart</p>
+</article>
+<article class="card watch">
+  <div class="card-top">
+    <h3>McDonald&#x27;s xStock</h3>
+    <span class="symbol">MCDX</span>
+    <span class="direction">Cheaper on the exchanges</span>
+    <span class="verdict-chip unverified">Unverified</span>
+  </div>
+  <div class="watch-line">
+    <span>Exchanges <b>$280.80</b></span>
+    <span>Solana pools <b>$282.46</b></span>
+    <span>Raw gap <b>+0.59%</b></span>
+    <span>Best net after costs <b class="negative">-0.90%</b>
+      at $500</span>
+  </div>
+  <p class="watch-reason">the two sides&#x27; ticker timestamps are 1214s apart</p>
+</article>
+</section>
+<section>
+  <h2>The graveyard</h2>
+  <p class="section-note">Gaps the board killed today because they were
+  traps: frozen prices, painted prices, and other mirages. Each kill keeps
+  its reason.</p>
+  
+<article class="card kill">
+  <div class="card-top">
+    <h3>io.net</h3>
+    <span class="symbol">IO</span>
+    <span class="direction">Cheaper in the Solana pool</span>
+    <span class="verdict-chip kill">Killed 19:34 UTC</span>
+  </div>
+  <div class="watch-line">
+    <span>Apparent gap <b>+0.68%</b></span>
+  </div>
+  <ul class="kill-reasons"><li>main pool recorded zero swaps in the last 24 hours; the price is frozen</li><li>main pool saw only 0 swaps in 24h; the price rests on a handful of trades</li></ul>
+</article>
+<article class="card kill">
+  <div class="card-top">
+    <h3>io.net</h3>
+    <span class="symbol">IO</span>
+    <span class="direction">Cheaper in the Solana pool</span>
+    <span class="verdict-chip kill">Killed 19:31 UTC</span>
+  </div>
+  <div class="watch-line">
+    <span>Apparent gap <b>+0.34%</b></span>
+  </div>
+  <ul class="kill-reasons"><li>main pool recorded zero swaps in the last 24 hours; the price is frozen</li><li>main pool saw only 0 swaps in 24h; the price rests on a handful of trades</li></ul>
+</article>
+</section>
+  <footer>
+    <p><span class="attribution">Data by Coingecko API.</span>
+    Pool reserves and trade counts come from Solana onchain data served by
+    CoinGecko. Token mint checks are read directly from the Solana chain.
+    This board records and reports prices. It never trades, never holds
+    funds, and never connects a wallet.</p>
+  </footer>
+</div>
+</body>
+</html>
